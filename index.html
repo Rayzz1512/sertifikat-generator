@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Sertifikat</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Reset default margin and padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e9ecef;
+            color: #343a40;
+            line-height: 1.6;
+        }
+
+        /* Container styling */
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Heading styling */
+        h1, h2 {
+            text-align: center;
+            color: #007bff;
+            margin-bottom: 20px;
+        }
+
+        /* Form box styling */
+        .form-box {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #007bff;
+            border-radius: 10px;
+            background: #f8f9fa;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .form-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Label styling */
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+
+        /* Input styling */
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="file"],
+        button {
+            width: 100%;
+            padding: 12px;
+            margin: 5px 0 15px;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="date"]:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        /* Button styling */
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 12px;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        button:hover {
+            background-color: #b37700;
+            transform: translateY(-2px);
+        }
+
+        /* Styling untuk dua kolom */
+        .form-row {
+            display: flex; /* Menggunakan Flexbox untuk membuat dua kolom */
+            justify-content: space-between; /* Memberikan jarak antara kolom */
+        }
+
+        .form-column {
+            flex: 1; /* Membuat kolom memiliki lebar yang sama */
+            margin-right: 20px; /* Memberikan margin kanan pada kolom pertama */
+        }
+
+        .form-column:last-child {
+            margin-right: 0; /* Menghilangkan margin kanan pada kolom kedua */
+        }
+
+        /* Link styling */
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 20px auto;
+            text-align: center;
+            background-color: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        /* Horizontal line styling */
+        hr {
+            margin: 20px 0;
+            border: 0;
+            border-top: 1px solid #ced4da;
+        }
+
+        /* Styling untuk tombol hasil sertifikat */
+        .result-button {
+            text-align: right; /* Mengatur teks ke kanan */
+            margin-bottom: 20 px; /* Memberikan jarak di bawah tombol */
+        }
+    </style>
+</head>
+<body>
+    <h1>Pembuatan Sertifikat</h1>
+
+    <div class="container">
+        <!-- Form untuk Input Manual -->
+        <div class="form-box">
+            <form action="generate.php" method="post" enctype="multipart/form-data">
+                <h2>Input Manual:</h2>
+                
+                <div class="form-row">
+                    <div class="form-column">
+                        <label for="nama">Nama Peserta:</label>
+                        <input type="text" id="nama" name="nama" required>
+                        
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                        
+                        <label for="acara">Nama Acara:</label>
+                        <input type="text" id="acara" name="acara" required>
+                        
+                        <label for="tanggal">Tanggal Acara:</label>
+                        <input type="date" id="tanggal" name="tanggal" required>
+                    </div>
+                    <div class="form-column">
+                        <label for="keterangan">Keterangan Sertifikat:</label>
+                        <input type="text" id="keterangan" name="keterangan" required>
+                        
+                        <label for="nama_sertifikat">Tempat:</label>
+                        <input type="text" id="nama_sertifikat" name="nama_sertifikat" required>
+                        
+                        <label for="jabatan">Jabatan:</label>
+                        <input type="text" id="jabatan" name="jabatan" required>
+                        
+                        <label for="nama_jabatan">Nama Penjabat:</label>
+                        <input type="text" id="nama_jabatan" name="nama_jabatan" required>
+                    </div>
+                </div>
+                
+                <label for="upload_template_manual">Unggah Template Sertifikat (PNG):</label>
+                <input type="file" id="upload_template_manual" name="upload_template" accept=".png" required>
+                
+                <button type="submit">Generate Sertifikat</button>
+            </form>
+        </div>
+
+        <!-- Form untuk Upload File Excel dan Template -->
+        <div class="form-box">
+            <form action="upload.php" method="post" enctype="multipart/form-data">
+                <h2>Upload File dan Template:</h2>
+                
+                <label for="file">Pilih File Excel:</label>
+                <input type="file" id="file" name="file" accept=".xls,.xlsx" required>
+                
+                <label for="upload_template_excel">Unggah Template Sertifikat (PNG):</label>
+                <input type="file" id="upload_template_excel" name="upload_template" accept=".png" required>
+                
+                <button type="submit">Upload dan Generate Sertifikat</button>
+            </form>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- Tombol untuk Hasil Sertifikat -->
+    <div class="container">
+        <div class="result-button">
+            <a href="view_certificates.php" class="btn btn-primary">Lihat Hasil Sertifikat</a>
+        </div>
+        <h2>Hasil Sertifikat</h2>
+    </div>
+</body>
+</html>

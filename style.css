@@ -1,0 +1,141 @@
+/* styl.css */
+
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef;
+    color: #343a40;
+    line-height: 1.6;
+}
+
+/* Container styling */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading styling */
+h1, h2 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+/* Form box styling */
+.form-box {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #007bff;
+    border-radius: 10px;
+    background: #f8f9fa;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.form-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Label styling */
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+/* Input styling */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+input[type="file"],
+button {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 15px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Button styling */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Link styling */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 20px auto;
+    text-align: center;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+/* Horizontal line styling */
+hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #ced4da;
+}
+/* Tambahkan ini ke styl.css */
+
+/* Styling untuk tombol hasil sertifikat */
+.result-button {
+    text-align: right; /* Mengatur teks ke kanan */
+    margin-bottom: 20px; /* Memberikan jarak di bawah tombol */
+}
+
+/* Jika Anda ingin menyesuaikan tombol lebih lanjut */
+.result-button .btn {
+    background-color: #28a745; /* Warna tombol */
+    padding: 10px 20px; /* Padding tombol */
+    border-radius: 5px; /* Sudut tombol */
+    text-decoration: none; /* Menghilangkan garis bawah */
+    color: white; /* Warna teks tombol */
+    transition: background-color 0.3s; /* Transisi warna */
+}
+
+.result-button .btn:hover {
+    background-color: #218838; /* Warna tombol saat hover */
+}
