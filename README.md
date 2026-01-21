@@ -45,7 +45,7 @@ sertifikat-generator/
 ## Instalasi
 1. Clone atau download repository ini
 2. Letakkan folder project di `htdocs`
-3. Jalankan `composer install`
+3. Jalankan `composer install` (Jika belum tersedia coba download dan kaitkan dengan composer yang ada)
 4. Import database melalui phpMyAdmin
 5. Jalankan aplikasi melalui browser
 
