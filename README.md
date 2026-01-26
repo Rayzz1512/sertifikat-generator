@@ -1,7 +1,7 @@
 # Sertifikat Generator
 
 ## Deskripsi
-Sertifikat Generator adalah aplikasi berbasis web yang digunakan untuk membuat sertifikat digital secara otomatis berdasarkan data peserta. Sistem ini mendukung pembacaan data peserta dari file Excel sehingga mempermudah proses input data dalam jumlah besar. Untuk membaca dan memproses file Excel, aplikasi ini menggunakan **Composer** sebagai dependency manager dengan library pihak ketiga.
+Sertifikat Generator adalah aplikasi berbasis web yang digunakan untuk membuat sertifikat digital secara otomatis berdasarkan data peserta. Sistem ini mendukung pembacaan data peserta dari file Excel sehingga mempermudah proses input data dalam jumlah besar. Untuk membaca dan memproses file Excel, aplikasi ini menggunakan **Composer** sebagai dependency manager dengan library pihak ketiga. Awokwowkowk
 
 Aplikasi ini dirancang untuk membantu proses administrasi sertifikat agar lebih cepat, efisien, dan meminimalkan kesalahan input manual, khususnya pada kegiatan seperti seminar, pelatihan, dan workshop.
 
