@@ -57,3 +57,4 @@ sertifikat-generator/
 
 ## Catatan
 Folder `vendor` dihasilkan otomatis oleh Composer.
+:)
